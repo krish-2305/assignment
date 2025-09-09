@@ -1,0 +1,8 @@
+streamlit
+crewai
+python-dotenv
+langchain
+langchain-google-genai
+langchain-community
+reportlab
+streamlit_lottie
